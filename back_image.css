@@ -1,0 +1,51 @@
+/* .myimage {
+  width: 600px;
+  height: 600px;
+  color: aliceblue;
+  border:2px solid red;
+  background-image: url("./AI_image.jpg");
+  background-repeat: repeat;
+
+}
+.myimage1 {
+  width: 600px;
+  height: 600px;
+  border:2px solid red;
+  background-image: url("./AI_image.jpg");
+  background-repeat: no-repeat;
+
+}
+.myimage2 {
+  width: 600px;
+  height: 600px;
+  border:2px solid red;
+  background-image: url("./AI_image.jpg");
+  background-repeat: repeat-x;
+
+}
+.myimage3 {
+  width: 600px;
+  height: 600px;
+  border:2px solid red;
+  background-image: url("./AI_image.jpg");
+  background-repeat: repeat-y;
+
+}
+/* background_pos */
+/* .myimage4 {
+  width: 600px;
+  height: 600px;
+  border:2px solid red;
+  background-image: url("./AI_image.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+
+}  */
+.myimage5 {
+  width: 600px;
+  height: 600px;
+  border:2px solid red;
+  background-image: url("./AI_image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}

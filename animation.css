@@ -1,0 +1,150 @@
+.demo {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  animation-name: Myanimation;
+  animation-duration: 4s;
+  position: relative;
+  animation-iteration-count: infinite;
+}
+@keyframes Myanimation {
+  from {
+    background-color: black;
+    left: 0px;
+    border-radius: 0%;
+  }
+  to {
+    background-color: red;
+    left: 200px;
+    border-radius: 75%;
+  }
+}
+
+
+.demo1 {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  animation-name: Myanimation1;
+  animation-duration: 4s;
+  position: relative;
+  animation-iteration-count: infinite;
+  /* for smooth */
+  animation-timing-function: linear;
+}
+@keyframes Myanimation1 {
+  0% {
+    background-color: black;
+    left: 0px;
+    
+  }
+  25% {
+    background-color: red;
+    left: 200px;
+    
+  }
+   75% {
+    background-color: green;
+    left: 200px;
+    
+  }
+   100% {
+    background-color: yellow;
+    left: 200px;
+    
+  }
+}
+
+.demo2 {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  animation-name: Myanimation2;
+  animation-duration: 4s;
+  animation-iteration-count: infinite;
+  animation-timing-function: ease-in ;
+  animation-direction: alternate;
+  position: relative;
+}
+@keyframes Myanimation2 {
+  0% {
+    background-color: black;
+    left: 0px;
+    
+  }
+  25% {
+    background-color: red;
+    left: 200px;
+    
+  }
+   75% {
+    background-color: green;
+    left: 200px;
+    
+  }
+   100% {
+    background-color: yellow;
+    left: 200px;
+    
+  }
+}
+
+.demo3 {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  animation: Myanimation3 4s ease-out 1s infinite alternate;
+  position: relative;
+}
+@keyframes Myanimation3{
+  0% {
+    background-color: black;
+    left: 0px;
+    
+  }
+  25% {
+    background-color: red;
+    left: 200px;
+    
+  }
+   75% {
+    background-color: green;
+    left: 200px;
+    
+  }
+   100% {
+    background-color: yellow;
+    left: 200px;
+    
+  }
+}
+
+.demo4 {
+  width: 100px;
+  height: 100px;
+  background-color: black;
+  animation: Myanimation4 4s ease-in-out 1s infinite alternate;
+  position: relative;
+}
+@keyframes Myanimation4 {
+  0% {
+    background-color: black;
+    left: 0px;
+    
+  }
+  25% {
+    background-color: red;
+    left: 200px;
+    
+  }
+   75% {
+    background-color: green;
+    left: 200px;
+    
+  }
+   100% {
+    background-color: yellow;
+    left: 200px;
+    
+  }
+}

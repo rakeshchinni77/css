@@ -1,0 +1,26 @@
+body {
+  margin: 0px;
+  padding: 0px;
+  height: 100%;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+}
+.solar_system {
+  position: relative;
+}
+.sun {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #fff, #ffdf00, #ff9900);
+    box-shadow: 0 0 50px #ff9900, 0 0 100px #ff9900;
+    z-index: 10;   
+}
+

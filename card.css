@@ -1,0 +1,48 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.grandparent {
+    perspective: 500px;
+}
+.parent {
+  width: 200px;
+  height: 150px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 2s linear;
+}
+.parent:hover {
+  transform: rotateY(180deg);
+}
+.front {
+  width: 200px;
+  height: 150px;
+  background-color: blue;
+  border-radius: 75%;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: absolute;
+  top: 0px;
+  backface-visibility: hidden;
+}
+.back {
+  width: 200px;
+  height: 150px;
+  background-color: rgb(255, 0, 0);
+  border-radius: 75%;
+  color: aliceblue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column; 
+  position: absolute;
+  top: 0px;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
+

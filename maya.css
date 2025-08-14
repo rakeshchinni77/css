@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+  height: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background-color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo img {
+  height: 65px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.logout-btn button {
+  width: 100px;
+  height: 45px;
+  background-color: #008037;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn button:hover {
+  background-color: #005f28;
+}
+.left-section {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.hero-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f8fa;
+  padding: 40px 60px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.tagline-img {
+  width: 100%;
+  max-width: 400px;
+}
+
+.hero-right {
+  flex: 1;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.students-img {
+  max-width: 100%;
+  height: auto;
+  z-index: 1;
+}
+
+.info-card {
+  position: absolute;
+  bottom: 20px;
+  left: 60px;
+  width: 220px;
+  z-index: 2;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+}
+.feat1 {
+  height: 100px;
+}

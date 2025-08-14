@@ -1,0 +1,23 @@
+
+.para {
+  text-align: center;
+  color:blue;
+}
+
+.para1 {
+  text-align-last: justify;
+  color: rgb(red, green, blue);
+}
+
+.para2 {
+  direction: rtl;
+  color: red;
+}
+/* spacing */
+.para3 {
+  letter-spacing: 4px;
+}
+
+.para4 {
+  word-spacing: 10px;
+}

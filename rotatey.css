@@ -1,0 +1,37 @@
+
+.parent {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  top: 10px;
+  transform: rotatey(45deg);
+
+}
+.parent1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  top: 100px;
+  transform: rotatey(180deg);
+  
+}
+.parent2 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  top: 200px;
+  transform: rotatey(280deg);
+  
+
+}
+.parent3 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+ position: relative;
+  top: 300px;
+
+}

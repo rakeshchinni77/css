@@ -1,0 +1,41 @@
+.box {
+  position: relative;
+  top: 50px;
+  width: 100px;
+  height: 100px;
+  left: 100px;
+
+  /* border: 2px solid black; */
+  box-shadow: 0px 0px 10px 1px rgb(143, 138, 138);
+
+}
+/* sun */
+.box1 {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  top: 100px;
+  left: 100px;
+  border-radius: 50%;
+  background-color: rgb(255, 140, 0);
+  box-shadow: 0px 0px 20px 2px orangered;
+}
+/* text shadow */
+.box2 {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  top: 150px;
+  left: 100px;
+  font-size: 60px;
+  text-shadow: 0px 0px 30px rgb(255, 0, 0);
+}
+.box3 {
+  width: 100px;
+  height: 100px;
+  position: relative;
+  top: 190px;
+  left: 150px;
+  font-size: 60px;
+  text-shadow: 5px 5px red;
+}

@@ -1,0 +1,13 @@
+/* /* .parent h1 {
+  color: blue;
+} */
+.parent>h1 {
+  color: blue;
+}
+/* ! this is for plus(+) and tilt(~) */
+/* div + p {
+  color: brown;
+} */
+div ~ p {
+  color: blueviolet;
+}

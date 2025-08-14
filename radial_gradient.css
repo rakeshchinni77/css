@@ -1,0 +1,17 @@
+.box {
+  width: 400px;
+  height: 400px;
+  background-image: radial-gradient(green,yellow);
+}
+/* we can % */
+.box1 {
+  width: 400px;
+  height: 400px;
+  background-image: radial-gradient(green,yellow 20%,green 50%);
+}
+/* repeating gradient */
+.box2 {
+  width: 400px;
+  height: 400px;
+  background-image: repeating-radial-gradient(green 5%,blue 15%,yellow 35%);
+}

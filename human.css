@@ -1,0 +1,83 @@
+.head {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  position: absolute;
+  top: 200px;
+  border: 2px solid black;
+  left: 700px;
+  z-index: 1;
+  background-color: rgb(245, 229, 210);
+}
+.hair {
+  width: 160px;
+  height: 150px;
+  border-radius: 50%;
+  position: absolute;
+  top: 165px;
+  border: 2px solid black;
+  left: 695px;
+  background-color: black;
+}
+.eyel {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  position: absolute;
+  top: 250px;
+  left: 725px;
+  z-index: 2;
+
+}
+.eye_dot1{
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: black;
+  position: absolute;
+  top: 260px;
+  left: 735px;
+  z-index: 3;
+
+}
+.eyer {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: aliceblue;
+  position: absolute;
+  top: 250px;
+  left: 790px;
+  z-index: 2;
+
+}
+.eye_dot2{
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: black;
+  position: absolute;
+  top: 260px;
+  left: 800px;
+  z-index: 3;
+
+}
+.mouth {
+  width: 80px;
+  height: 30px;
+  border-radius: 0px 0px 70% 70%;
+  background-color: red;
+  position: absolute;
+  top: 300px;
+  left: 736px;
+  z-index: 3;
+}
+.neck {
+  width: 30px;
+  height: 60px;
+  position: absolute;
+  top: 350px;
+  border: 2px solid black;
+  left: 760px;
+}

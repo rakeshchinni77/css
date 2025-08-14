@@ -1,0 +1,12 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.parent {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  /* transform: translatey(100px); */
+  transform: translate(100px,-20px);
+}

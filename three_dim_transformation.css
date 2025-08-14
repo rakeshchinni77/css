@@ -1,0 +1,30 @@
+body {
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.parent {
+  width: 350px;
+  height: 200px;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+  border: 2px solid white;
+  
+}
+.child {
+  width: 100%;
+  height: 100%;
+  background-color: aqua;
+  color: red;
+  transform: rotatex(20deg);
+  animation: Myanimation 2s linear infinite;
+}
+@keyframes Myanimation {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}

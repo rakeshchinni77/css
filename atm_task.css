@@ -1,0 +1,15 @@
+.top {
+  width: 1013px;
+  height: 141px;
+  background-color: red;
+  position: absolute;
+  top: 0px;
+
+}
+.bottom {
+  width: 1013px;
+  height: 259px;
+  background-color: rgb(201, 200, 198);
+  position: absolute;
+  top: 141px;
+}

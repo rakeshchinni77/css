@@ -1,0 +1,11 @@
+.box {
+  width: 400px;
+  height: 400px;
+  background-image: conic-gradient(at 40% 60%,red,green,blue);
+}
+.box1 {
+  width: 400px;
+  height: 400px;
+  background-image: conic-gradient(red,rgb(71, 230, 71),blue);
+  border-radius: 50%;
+}

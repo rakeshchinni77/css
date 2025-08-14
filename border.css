@@ -1,0 +1,30 @@
+.parent {
+  color: aqua;
+  border-width: 5px;
+  border-style: dashed;
+  border-color: blue;
+}
+/* shortcut */
+.parent1 {
+  color: aqua;
+  border: 5px solid blue;
+  border-radius: 20px 0px 100px 150px;
+}
+/* border ways */
+.parent2 {
+  border-top: 5px;
+  border-top-style: solid;
+  border-top-color: blueviolet;
+
+  border-right: 5px;
+  border-right-style: dashed;
+  border-right-color: yellow;
+
+  border-bottom: 5px;
+  border-bottom-style: dotted;
+  border-bottom-color: brown;
+
+  border-left: 5px;
+  border-left-style: groove;
+  border-left-color: green;
+}

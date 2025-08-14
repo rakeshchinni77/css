@@ -1,0 +1,86 @@
+.parent {
+  width: 100%;
+  height: 700px;
+  border: 5px solid black;
+  color: aliceblue;
+  font-size: 40px;
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  grid-template-columns: repeat(3,1fr);
+  align-items: center;
+  justify-items: center;
+  flex-wrap: wrap;
+  
+}
+.child1 {
+  width: 400px;
+  height: 400px;
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+.child2 {
+  width: 400px;
+  height: 400px;
+  background-color: blue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+
+}
+.child3 {
+  width: 400px;
+  height: 400px;
+  background-color: green;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+
+}
+.child4 {
+  width: 400;
+  height: 400px;
+  background-color: yellow;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+
+}
+.child5 {
+  width: 400px;
+  height: 400px;
+  background-color: grey;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+
+}
+.child6 {
+  width: 400px;
+  height: 400px;
+  background-color: orange;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+
+}
+.parent1 {
+  width: 700px;
+  height: 700px;
+  border: 5px solid black;
+  background-color: aliceblue;
+  display: grid;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+
+}
+.child {
+  border: 5px solid red;
+}

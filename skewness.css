@@ -1,0 +1,37 @@
+/* body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+.parent {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transform: skewx(20deg);
+  position: relative;
+  top: 100px;
+}
+.parent1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transform: skewx(-20deg);
+  position: relative;
+  top: 200px;
+}
+.parent2 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transform: skewy(20deg);
+  position: relative;
+  top: 300px;
+}
+.parent3 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  transform: skewy(-20deg);
+  position: relative;
+  top: 400px;
+}

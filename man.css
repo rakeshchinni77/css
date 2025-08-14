@@ -1,0 +1,141 @@
+
+.head {
+  width: 100px;
+  height: 100px;
+  background: #fdd;
+  border-radius: 50%;
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 3px solid black;
+}
+
+.eye {
+  width: 10px;
+  height: 10px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 85px;
+}
+.left-eye { left: 48%; }
+.right-eye { left: 52%; }
+
+.mouth {
+  width: 40px;
+  height: 10px;
+  background: black;
+  position: absolute;
+  top: 115px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 0 0 20px 20px;
+}
+
+.neck {
+  width: 20px;
+  height: 30px;
+  background: #fdd;
+  position: absolute;
+  top: 145px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 3px solid black;
+}
+
+.body {
+  width: 100px;
+  height: 100px;
+  background: #c2f0ff;
+  position: absolute;
+  top: 175px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 3px solid black;
+}
+
+.buttons {
+  position: absolute;
+  top: 190px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.buttons::before {
+  content: '';
+  display: block;
+  width: 4px;
+  height: 40px;
+  border-left: 3px dotted black;
+}
+
+.pocket {
+  width: 20px;
+  height: 20px;
+  background: none;
+  border: 2px solid black;
+  position: absolute;
+  top: 195px;
+  left: calc(50% + 25px);
+}
+
+.arm {
+  width: 20px;
+  height: 80px;
+  background: #c2f0ff;
+  border: 3px solid black;
+  position: absolute;
+  top: 180px;
+}
+.left-arm {
+  left: calc(50% - 120px);
+  transform: rotate(30deg);
+}
+.right-arm {
+  left: calc(50% + 100px);
+  transform: rotate(-30deg);
+}
+
+.hand {
+  width: 30px;
+  height: 30px;
+  background: #fdd;
+  border: 3px solid black;
+  position: absolute;
+  top: 250px;
+}
+.left-hand { left: calc(50% - 135px); }
+.right-hand { left: calc(50% + 105px); }
+
+.shorts {
+  width: 100px;
+  height: 40px;
+  background: #99ccff;
+  border: 3px solid black;
+  position: absolute;
+  top: 275px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.leg {
+  width: 20px;
+  height: 60px;
+  background: #fdd;
+  border: 3px solid black;
+  position: absolute;
+  top: 315px;
+}
+.left-leg { left: calc(50% - 25px); }
+.right-leg { left: calc(50% + 5px); }
+
+.boot {
+  width: 30px;
+  height: 20px;
+  background: #ccc;
+  border: 3px solid black;
+  position: absolute;
+  top: 375px;
+}
+.left-boot { left: calc(50% - 30px); }
+.right-boot { left: calc(50% + 0px); }

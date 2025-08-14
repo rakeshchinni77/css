@@ -1,0 +1,6 @@
+.button:focus {
+     background-color: red;
+}
+.input:focus {
+  background-color: yellow;
+}

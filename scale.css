@@ -1,0 +1,32 @@
+/* body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+.parent {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+
+}
+.parent:hover {
+  transform: scale(1.5);
+}
+.parent1 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  top: 150px;
+  transform: scalex(2);
+
+}
+.parent2 {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  position: relative;
+  top: 250px;
+  transform: scaley(2)
+
+}

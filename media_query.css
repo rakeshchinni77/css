@@ -1,0 +1,22 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.demo {
+  width: 200px;
+  height: 200px;
+  background-color: green;
+}
+/* @media(max-width:720px) {
+  .demo {
+    background-color: yellow;
+  }
+} */
+
+@media(min-width:500px) and (max-width:600px) {
+  .demo {
+    background-color: red;
+    display: block;
+  }
+}

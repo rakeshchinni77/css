@@ -1,0 +1,13 @@
+.para {
+  text-decoration-line: underline;
+  color:red;
+  text-decoration-color: blue;
+/* dotted/doubled/dashed */
+  text-decoration-style: solid; 
+  text-decoration-thickness: 1px;
+}
+.para1 {
+  text-decoration-line: line-through;
+  text-decoration-color: yellow;
+  text-decoration-style: dotted;
+}

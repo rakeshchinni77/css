@@ -1,0 +1,39 @@
+.nav_bar {
+  height: 50px;
+  border: 5px solid black;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  cursor: pointer;
+
+}
+.logo {
+  margin-left: 22px;
+  font-size: 30px;
+  color: aliceblue;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+}
+.menu_items {
+  margin: 0 30px;
+  color: aliceblue;
+  position: relative;
+  font-weight: bold;
+}
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;
+  color: orangered;
+}
+.menu_items:hover .dropdown {
+  display: block;
+}
+.user_icon {
+  font-size: 24px;
+  color: aliceblue;
+  margin-right: 22px;
+}
